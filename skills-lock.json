@@ -2,21 +2,21 @@
   "version": 2,
   "skills": {
     "audit-agent-context": {
-      "source": "avreymi-asraf/agent-skills",
+      "source": "avreymi-asraf/skills",
       "commit": "e480febbc88496d2fcd4be8e873ea98c686b4cfe",
       "sourceType": "github",
       "skillPath": "skills/audit-agent-context/SKILL.md",
       "computedHash": "0bdab01df24ef088954f92c6e1c3f123c3b122b404ef8a47dae203baf7f9607f"
     },
     "grow-autonomy": {
-      "source": "avreymi-asraf/agent-skills",
+      "source": "avreymi-asraf/skills",
       "commit": "e480febbc88496d2fcd4be8e873ea98c686b4cfe",
       "sourceType": "github",
       "skillPath": "skills/grow-autonomy/SKILL.md",
       "computedHash": "5d7463dfe6c323bf0db8b16c3805ab7170f36fb1058f87744165d3b756137af8"
     },
     "politics-investigator": {
-      "source": "avreymi-asraf/agent-skills",
+      "source": "avreymi-asraf/skills",
       "commit": "9fee9494fb75d1168ba507a8dbb3dd9050c45433",
       "sourceType": "github",
       "skillPath": "skills/politics-investigator/SKILL.md",
